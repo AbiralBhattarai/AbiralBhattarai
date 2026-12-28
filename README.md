@@ -9,12 +9,12 @@
 
 ### 🛠️ Things I've made
 
-| | Project | What it does | Install |
-| :-: | :-- | :-- | :-- |
-| 🎬 | **[sectra](https://github.com/AbiralBhattarai/sectra)** | long videos in, captioned clips out | [![sectra-mcp on PyPI](https://img.shields.io/pypi/v/sectra-mcp?label=pypi&color=ffb31f)](https://pypi.org/project/sectra-mcp/) |
-| 🦏 | **[riny](https://github.com/AbiralBhattarai/riny)** | typed WebSocket messages for async Python | [![riny on PyPI](https://img.shields.io/pypi/v/riny?label=pypi&color=ffb31f)](https://pypi.org/project/riny/) |
-| 🧠 | **[retenos](https://github.com/AbiralBhattarai/retenos)** | AI study sessions into sourced flashcards | [![retenos on PyPI](https://img.shields.io/pypi/v/retenos?label=pypi&color=ffb31f)](https://pypi.org/project/retenos/) |
-| 🔁 | **[usus](https://github.com/AbiralBhattarai/usus)** | workflow memory for Claude Code | [![usus on PyPI](https://img.shields.io/pypi/v/usus?label=pypi&color=ffb31f)](https://pypi.org/project/usus/) |
+| | Project | What it does | Version | Downloads | |
+| :-: | :-- | :-- | :-- | :-- | :-- |
+| 🎬 | **[sectra](https://github.com/AbiralBhattarai/sectra)** | long videos in, captioned clips out | [![sectra-mcp on PyPI](https://img.shields.io/pypi/v/sectra-mcp?label=pypi&color=ffb31f)](https://pypi.org/project/sectra-mcp/) | [![sectra-mcp total downloads](https://img.shields.io/pepy/dt/sectra-mcp?label=total&color=2f52d0)](https://pepy.tech/projects/sectra-mcp) | [![sectra-mcp monthly downloads](https://img.shields.io/pypi/dm/sectra-mcp?label=recent&color=2f52d0)](https://pypistats.org/packages/sectra-mcp) |
+| 🦏 | **[riny](https://github.com/AbiralBhattarai/riny)** | typed WebSocket messages for async Python | [![riny on PyPI](https://img.shields.io/pypi/v/riny?label=pypi&color=ffb31f)](https://pypi.org/project/riny/) | [![riny total downloads](https://img.shields.io/pepy/dt/riny?label=total&color=2f52d0)](https://pepy.tech/projects/riny) | [![riny monthly downloads](https://img.shields.io/pypi/dm/riny?label=recent&color=2f52d0)](https://pypistats.org/packages/riny) |
+| 🧠 | **[retenos](https://github.com/AbiralBhattarai/retenos)** | AI study sessions into sourced flashcards | [![retenos on PyPI](https://img.shields.io/pypi/v/retenos?label=pypi&color=ffb31f)](https://pypi.org/project/retenos/) | [![retenos total downloads](https://img.shields.io/pepy/dt/retenos?label=total&color=2f52d0)](https://pepy.tech/projects/retenos) | [![retenos monthly downloads](https://img.shields.io/pypi/dm/retenos?label=recent&color=2f52d0)](https://pypistats.org/packages/retenos) |
+| 🔁 | **[usus](https://github.com/AbiralBhattarai/usus)** | workflow memory for Claude Code | [![usus on PyPI](https://img.shields.io/pypi/v/usus?label=pypi&color=ffb31f)](https://pypi.org/project/usus/) | [![usus total downloads](https://img.shields.io/pepy/dt/usus?label=total&color=2f52d0)](https://pepy.tech/projects/usus) | [![usus monthly downloads](https://img.shields.io/pypi/dm/usus?label=recent&color=2f52d0)](https://pypistats.org/packages/usus) |
 
 ### ⚡ What I build with
 
