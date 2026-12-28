@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" role="img" aria-label="Hi, I'm Abiral. I train the model, then build everything it takes to ship it.">
-<rect x=".5" y=".5" width="859" height="199" rx="12" fill="#14130f" stroke="#34322a"/>
-<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace"><text x="32" y="98" font-size="48" font-weight="800" textLength="432" fill="#f1efe6">Hi, I'm Abiral.</text>
-<text x="32" y="158" font-size="14" fill="#f1efe6">I train the model, then build everything it takes to ship it.</text>
-<text x="616" y="32" font-size="13" fill="#9a9585">confusion</text><text x="828" y="186" font-size="13" text-anchor="end" fill="#9a9585">years</text></g>
-<path d="M430 51C384 32 270 34 248 72C234 110 320 124 374 119C440 112 464 84 438 60C420 44 372 38 328 41" fill="none" stroke="#7d97ff" stroke-width="3" stroke-linecap="round"/>
-<path d="M594 28V166H828" fill="none" stroke="#9a9585"/><path d="M604.0 44.0L607.7 49.6L611.4 48.3L615.1 73.0L618.8 67.7L622.5 81.9L626.2 74.4L629.9 81.7L633.6 91.5L637.3 92.7L641.0 103.9L644.7 94.8L648.4 104.6L652.1 103.9L655.8 112.1L659.5 115.8L663.2 112.2L666.9 118.1L670.6 114.7L674.3 124.8L678.0 123.4L681.7 125.7L685.4 125.8L689.1 124.7L692.8 131.7L696.5 129.7L700.2 134.7L703.9 130.8L707.6 133.0L711.3 135.1L715.0 135.6L718.7 139.5L722.4 135.4L726.1 138.6L729.8 137.0L733.5 140.5L737.2 141.5L740.9 139.9L744.6 141.6L748.3 139.2L752.0 143.6L755.7 142.4L759.4 143.8L763.1 142.8L766.8 141.8L770.5 144.9L774.2 143.5L777.9 146.4L781.6 143.5L785.3 144.4L789.0 144.8L792.7 145.1L796.4 147.3L800.1 144.5L803.8 146.3L807.5 144.4L811.2 146.8L814.9 147.1L818.6 146.2L822.3 146.9L826.0 144.7" fill="none" stroke="#ffb31f" stroke-width="2.5" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 160" width="860" height="160" role="img" aria-label="Hi, I'm Abiral. I train the model, then build everything it takes to ship it.">
+<rect x=".5" y=".5" width="859" height="159" rx="12" fill="#161b22" stroke="#30363d"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" text-anchor="middle">
+<text x="430" y="80" font-size="44" font-weight="800" fill="#f0f6fc">Hi, I'm Abiral.</text>
+<text x="430" y="118" font-size="15" fill="#9da7b3">I train the model, then build everything it takes to ship it.</text>
+</g>
 </svg>
